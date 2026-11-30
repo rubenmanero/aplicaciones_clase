@@ -3,17 +3,18 @@ package com.ruben.aplicaciones_clase
 import android.content.Intent
 import android.os.Bundle
 import android.widget.Button
-import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
-import androidx.core.view.ViewCompat
-import androidx.core.view.WindowInsetsCompat
 import com.ruben.aplicaciones_clase.BoardgamesApp.BoardgamesActivity
-import com.ruben.aplicaciones_clase.Examen2024Dual.MemoryActivity
+import com.ruben.aplicaciones_clase.Calcutreladora.CalcutreladoraActivity
+import com.ruben.aplicaciones_clase.DotHunter.DotHunterActivity
+import com.ruben.aplicaciones_clase.Memory.MemoryActivity
 import com.ruben.aplicaciones_clase.HelloApp.MainActivity
 import com.ruben.aplicaciones_clase.ImcApp.ImcActivity
+import com.ruben.aplicaciones_clase.IntCalculator.CalculatorActivity
 import com.ruben.aplicaciones_clase.MessageApp.MessageActivity
 import com.ruben.aplicaciones_clase.ReviewApp.ReviewActivity
 import com.ruben.aplicaciones_clase.SuperheroApp.SuperheroListActivity
+import com.ruben.aplicaciones_clase.TicTacToe.TicTacToeActivity
 import kotlin.jvm.java
 
 class MenuActivity : AppCompatActivity() {
@@ -41,6 +42,18 @@ class MenuActivity : AppCompatActivity() {
 
         val btnMemoryApp = findViewById<Button>(R.id.btnMemory)
         btnMemoryApp.setOnClickListener { navigateToMemoryApp() }
+
+        var btnCalcutreladora = findViewById<Button>(R.id.btnCalcutreladora)
+        btnCalcutreladora.setOnClickListener { navigateToCalcutreladora() }
+
+        var btnDotHunter = findViewById<Button>(R.id.btnDotHunter)
+        btnDotHunter.setOnClickListener { navigateToDotHunter() }
+
+        var btnTicTacToe = findViewById<Button>(R.id.btnTicTacToe)
+        btnTicTacToe.setOnClickListener { navigateToTicTacToe() }
+
+        var btnIntCalculator = findViewById<Button>(R.id.btnIntCalculator)
+        btnIntCalculator.setOnClickListener { navigateToIntCalculator() }
     }
 
     private fun navigateToHelloApp() {
@@ -74,6 +87,26 @@ class MenuActivity : AppCompatActivity() {
     }
     private fun navigateToMemoryApp() {
         val intent = Intent(this, MemoryActivity::class.java)
+        startActivity(intent)
+    }
+
+    private fun navigateToCalcutreladora() {
+        var intent = Intent(this, CalcutreladoraActivity::class.java)
+        startActivity(intent)
+    }
+
+    private fun navigateToDotHunter() {
+        var intent = Intent(this, DotHunterActivity::class.java)
+        startActivity(intent)
+    }
+
+    private fun navigateToTicTacToe() {
+        var intent = Intent(this, TicTacToeActivity::class.java)
+        startActivity(intent)
+    }
+
+    private fun navigateToIntCalculator() {
+        var intent = Intent(this, CalculatorActivity::class.java)
         startActivity(intent)
     }
 }

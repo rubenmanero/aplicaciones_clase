@@ -88,6 +88,10 @@
             android:name=".Calcutreladora.CalcutreladoraResultActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
+        <activity
+            android:name=".CheckersGame.CheckersActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
     </application>
 
 </manifest>

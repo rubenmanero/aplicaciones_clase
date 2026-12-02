@@ -6,6 +6,7 @@ import android.widget.Button
 import androidx.appcompat.app.AppCompatActivity
 import com.ruben.aplicaciones_clase.BoardgamesApp.BoardgamesActivity
 import com.ruben.aplicaciones_clase.Calcutreladora.CalcutreladoraActivity
+import com.ruben.aplicaciones_clase.CheckersGame.CheckersActivity
 import com.ruben.aplicaciones_clase.DotHunter.DotHunterActivity
 import com.ruben.aplicaciones_clase.Memory.MemoryActivity
 import com.ruben.aplicaciones_clase.HelloApp.MainActivity
@@ -54,6 +55,9 @@ class MenuActivity : AppCompatActivity() {
 
         var btnIntCalculator = findViewById<Button>(R.id.btnIntCalculator)
         btnIntCalculator.setOnClickListener { navigateToIntCalculator() }
+
+        var btnCheckers = findViewById<Button>(R.id.btnCheckers)
+        btnCheckers.setOnClickListener { navigateToCheckers() }
     }
 
     private fun navigateToHelloApp() {
@@ -107,6 +111,11 @@ class MenuActivity : AppCompatActivity() {
 
     private fun navigateToIntCalculator() {
         var intent = Intent(this, CalculatorActivity::class.java)
+        startActivity(intent)
+    }
+
+    private fun navigateToCheckers() {
+        var intent = Intent(this, CheckersActivity::class.java)
         startActivity(intent)
     }
 }

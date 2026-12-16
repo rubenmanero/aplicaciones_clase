@@ -78,8 +78,8 @@ class CheckersActivity : AppCompatActivity() {
         when (position) {
             3, 4, 9, 10, 16 -> {
                 if (index == position - 2 || index == position - 3) {
-                    checkCrash(index)
-                    checkWin()
+                    //checkCrash(index)
+                    //checkWin()
                     tiles[position].setCardBackgroundColor(getColor(R.color.black))
                     tiles[index].setCardBackgroundColor(getColor(R.color.purple_200))
                     position = index
@@ -88,7 +88,7 @@ class CheckersActivity : AppCompatActivity() {
 
             5, 11 -> {
                 if (index == position - 3) {
-                    checkWin()
+                    //checkWin()
                     tiles[position].setCardBackgroundColor(getColor(R.color.black))
                     tiles[index].setCardBackgroundColor(getColor(R.color.purple_200))
                     position = index
